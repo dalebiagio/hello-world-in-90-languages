@@ -3,6 +3,6 @@ main() {
   putchar(a); putchar(b);
   putchar(c); putchar('!*n');
 }
-a 'hell';
-b 'o, w';
+a 'Hell';
+b 'o, W';
 c 'orld';

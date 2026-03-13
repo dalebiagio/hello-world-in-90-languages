@@ -1,2 +1,1 @@
-DECLARE @msg VARCHAR(13) = 'Hello, World!';
-SELECT @msg;
+SELECT 'Hello, World!' AS msg;

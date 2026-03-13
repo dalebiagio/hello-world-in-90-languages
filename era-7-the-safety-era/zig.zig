@@ -1,6 +1,7 @@
 const std = @import("std");
 
-pub fn main() void {
+pub fn main() !void {
     const msg = "Hello, World!";
-    std.debug.print("{s}\n", .{msg});
+    const stdout = std.io.getStdOut().writer();
+    try stdout.print("{s}\n", .{msg});
 }
