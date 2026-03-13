@@ -1,0 +1,3 @@
+MSG = "Hello, World!"
+OUTPUT = MSG
+END

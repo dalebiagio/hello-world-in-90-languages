@@ -1,0 +1,5 @@
+msg : Text
+msg = "Hello, World!"
+
+main : '{IO, Exception} ()
+main _ = printLine msg

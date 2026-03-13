@@ -1,0 +1,5 @@
+Hello: PROC OPTIONS(MAIN);
+  DCL msg CHAR(13);
+  msg = 'Hello, World!';
+  PUT LIST(msg);
+END Hello;

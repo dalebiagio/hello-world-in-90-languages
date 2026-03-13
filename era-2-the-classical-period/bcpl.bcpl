@@ -1,0 +1,5 @@
+GET "LIBHDR"
+LET start() BE
+$( LET msg = "Hello, World!*N"
+   writes(msg)
+$)

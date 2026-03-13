@@ -1,0 +1,2 @@
+make "msg [Hello, World!]
+print :msg

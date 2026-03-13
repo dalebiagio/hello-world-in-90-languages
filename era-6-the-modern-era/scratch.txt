@@ -1,0 +1,2 @@
+set [msg v] to [Hello, World!]
+say (msg)

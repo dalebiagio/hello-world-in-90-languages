@@ -1,0 +1,5 @@
+msg :: [char]
+msg = "Hello, World!"
+
+main :: [sys_message]
+main = [Stdout msg]

@@ -1,0 +1,6 @@
+begin
+  text msg;
+  msg :- "Hello, World!";
+  OutText(msg);
+  OutImage
+end

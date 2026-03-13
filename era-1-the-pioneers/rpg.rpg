@@ -1,0 +1,3 @@
+Dcl-S msg Char(13) Inz('Hello, World!');
+Dsply msg;
+*Inlr = *On;
